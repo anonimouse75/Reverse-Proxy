@@ -1,0 +1,12 @@
+{
+  "name": "rev-proxy",
+  "version": "1.0.0",
+  "main": "rev-proxy-setting.js",
+  "scripts": {
+    "start": "node rev-proxy-setting.js"
+  },
+  "dependencies": {
+    "express": "^4.18.2",
+    "http-proxy-middleware": "^2.0.6"
+  }
+}
